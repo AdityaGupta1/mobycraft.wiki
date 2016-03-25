@@ -8,10 +8,10 @@ This wiki will help you get started with mobycraft. It has instructions for down
 
 .Common errors and how to fix them
 [width="40%",frame="topbot",options="header"]
-|========================================================================================
-|Error     |How to fix it
+|===============================================================================================================
+|Error     |How to fix it     |Other notes
 
 |Executing docker commands gives error `Cannot connect to the Docker daemon. Is the docker daemon running on this host?`     |Run these two commands in order: `docker-machine restart <docker machine name>` and `eval $(docker-machine env)`.
 
-|Minecraft randomly freezes for more than a few seconds     |Your docker machine is not started. Start it using `docker-machine start <docker machine name>`
-|========================================================================================
+|Minecraft randomly freezes for more than a few seconds     |Your docker machine is not started. Start it using `docker-machine start <docker machine name>`.     |This could also be a result of the mod building a large number of containers at one time. If you use `docker-compose` or other similar tools and have just made a large number of new containers or removed a large number of containers, this lag time is normal.
+|===============================================================================================================
