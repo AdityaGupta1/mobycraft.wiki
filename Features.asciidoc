@@ -1,5 +1,7 @@
 = Features
 
+This page lists the many features of the mod and what they do.
+
 == Commands
 
 This mod makes many Docker commands usable in Minecraft. To see the full list of commands and their purposes, see <<commands_list>>.
@@ -40,6 +42,8 @@ To see an image of one of these containers, see <<container>>.
 [[container]]
 .A Minecraft Docker container
 image::https://github.com/AdityaGupta1/mobycraft/blob/master/images/outside-container.png[A Minecraft Docker container]
+
+The containers refresh at a rate that you can set in the mod's config file.
 
 == Other
 
