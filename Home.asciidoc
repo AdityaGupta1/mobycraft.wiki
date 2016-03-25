@@ -15,7 +15,7 @@ For a complete list of features, see the https://github.com/AdityaGupta1/mobycra
 == Troubleshooting
 
 .Common errors and how to fix them
-[width="40%",frame="topbot",options="header"]
+[width="100%",frame="topbot",options="header"]
 |===============================================================================================================
 |Error     |How to fix it     |Other notes
 
