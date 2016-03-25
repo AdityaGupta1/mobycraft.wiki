@@ -1,0 +1,15 @@
+= Welcome to the mobycraft wiki!
+
+This wiki will help you get started with mobycraft. It has instructions for downloading + installing the mod, debugging common errors, and more.
+
+== Download + Install
+
+== Troubleshooting
+
+.Common errors and how to fix them
+[width="40%",frame="topbot",options="header"]
+|========================================================================================
+|Error     |How to fix it
+
+|Executing docker commands gives error `Cannot connect to the Docker daemon. Is the docker daemon running on this host?`     |Run these two commands in order: `docker-machine restart <docker machine name>`, `eval $(docker-machine env)`
+|========================================================================================
