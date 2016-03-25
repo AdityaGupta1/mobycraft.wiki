@@ -10,6 +10,8 @@ This wiki will help you get started with mobycraft. Here, you can find features 
 
 For a complete list of features, see the https://github.com/AdityaGupta1/mobycraft/wiki/Features[Features page].
 
+To see what features are coming soon, see the https://github.com/AdityaGupta1/mobycraft/issues[issue tracker].
+
 == Download + Install
 
 TODO over spring break
