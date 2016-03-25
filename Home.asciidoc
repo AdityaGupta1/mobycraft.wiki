@@ -8,7 +8,7 @@ This wiki will help you get started with mobycraft. Here, you can find features 
 . Docker commands such as `docker ps`, `docker start`, etc. in Minecraft
 . A 3D entity that resembles the Docker whale - Moby the 3D Minecraft whale mascot!
 
-For a complete list of features, see the FEATURES PAGE.
+For a complete list of features, see the https://github.com/AdityaGupta1/mobycraft/wiki/Features[Features page].
 
 == Download + Install
 
