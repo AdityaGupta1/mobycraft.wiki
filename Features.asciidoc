@@ -12,7 +12,7 @@ This mod makes many Docker commands usable in Minecraft. To see the full list of
 |===============================================================================================================
 |Docker Command                      |Minecraft Command                          |Purpose
 |`docker --help`                     |`/docker help`                             |Lists all of the Minecraft Docker commands and what they do
-|`docker run`                        |`/docker run <image> (name \| amount)`     |Creates a container with image `<image>` and optional name `(name)` or amount of containers `(amount)`
+|`docker run`                        |`/docker run <image> (name \| amount)`     |Creates a container with image `<image>` and optional name `(name)` or amount of containers `(amount)` (e.g. `/docker run nginx mobycraft` to run a new container with image `nginx` and name `mobycraft`)
 |`docker ps`                         |`/docker ps`                               |Lists all of the currently running containers and some useful information about them
 |`docker kill`                       |`/docker kill <name>`                      |Kills the container with name `<name>`
 |`docker kill $(docker ps -aq)`      |`/docker kill_all`                         |Kills all currently running containers
@@ -20,7 +20,7 @@ This mod makes many Docker commands usable in Minecraft. To see the full list of
 |`docker stop`                       |`/docker stop <name>`                      |Stops the container with name `<name>`
 |`docker rm`                         |`/docker rm <name>`                        |Removes the container with name `<name>`
 |`docker rm $(docker ps -aq)`        |`/docker rm_all`                           |Removes all currently existing containers
-|                                    |`/docker path <path>`                      |Tells Minecraft what the path to your Docker machine is (only needs to be used when the mod is installed for the first time)
+|                                    |`/docker path <path>`                      |Tells Minecraft what the path to your Docker machine is so that it can be saved in a config file and read from each time the mod loads (e.g. `/docker path /Users/Aditya/.docker/machine/machines/default` to set the path to `/Users/Aditya/.docker/machine/machines/default`)
 |`docker restart`                    |`/docker restart <name>`                   |Restarts container with name `<name>`
 |`docker images`                     |`/docker images`                           |Lists all of the currently installed images and some useful information about them
 |`docker rmi`                        |`/docker rmi <name>`                       |Removes the image with name `<name>`
