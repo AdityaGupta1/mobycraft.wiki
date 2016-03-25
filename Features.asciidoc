@@ -37,7 +37,7 @@ Containers in this mod are visualized using boxes of Blocks of Iron in columns o
 To see an image of one of these containers, see <<container>>.
 
 [[container]]
-. A Minecraft Docker container
+.A Minecraft Docker container
 image::https://github.com/AdityaGupta1/mobycraft/blob/master/images/outside-container.png[A Minecraft Docker container]
 
 == Other
