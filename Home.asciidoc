@@ -1,6 +1,14 @@
 = Welcome to the mobycraft wiki!
 
-This wiki will help you get started with mobycraft. It has instructions for downloading + installing the mod, debugging common errors, and more.
+This wiki will help you get started with mobycraft. Here, you can find features of the mod, instructions for downloading + installing the mod, ways to debug common errors, and more.
+
+== Features
+
+. Docker containers made of Minecraft blocks that you can interact with
+. Docker commands such as `docker ps`, `docker start`, etc. in Minecraft
+. A 3D entity that resembles the Docker whale - Moby the 3D Minecraft whale mascot!
+
+For a complete list of features, see the FEATURES PAGE.
 
 == Download + Install
 
