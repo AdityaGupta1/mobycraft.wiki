@@ -2,6 +2,9 @@
 
 == Commands
 
+This mod makes many Docker commands usable in Minecraft. To see the full list of commands and their purposes, see <<commands_list>>.
+
+[[commands_list]]
 .Docker commands in Minecraft
 [width="100%",frame="topbot",options="header"]
 |===============================================================================================================
@@ -23,5 +26,9 @@
 |===============================================================================================================
 
 == Blocks and Structures
+
+Containers in this mod are visualized using boxes of Blocks of Iron in columns of 10. Each of these containers has two signs: one for the container name and another for the container image. Inside, there is a button that can start/stop the container. Stopped containers have floors and ceilings made of Blocks of Redstone rather than Blocks of Iron.
+
+<a href="google.com">hi<\a>
 
 == Other
