@@ -11,5 +11,7 @@ This wiki will help you get started with mobycraft. It has instructions for down
 |========================================================================================
 |Error     |How to fix it
 
-|Executing docker commands gives error `Cannot connect to the Docker daemon. Is the docker daemon running on this host?`     |Run these two commands in order: `docker-machine restart <docker machine name>`, `eval $(docker-machine env)`
+|Executing docker commands gives error `Cannot connect to the Docker daemon. Is the docker daemon running on this host?`     |Run these two commands in order: `docker-machine restart <docker machine name>` and `eval $(docker-machine env)`.
+
+|Minecraft randomly freezes     |Your docker machine is not started. Start it using `docker-machine start <docker machine name>`
 |========================================================================================
