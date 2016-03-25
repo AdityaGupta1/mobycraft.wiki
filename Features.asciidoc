@@ -27,8 +27,16 @@ This mod makes many Docker commands usable in Minecraft. To see the full list of
 
 == Blocks and Structures
 
-Containers in this mod are visualized using boxes of Blocks of Iron in columns of 10. Each of these containers has two signs: one for the container name and another for the container image. Inside, there is a button that can start/stop the container. Stopped containers have floors and ceilings made of Blocks of Redstone rather than Blocks of Iron.
+Containers in this mod are visualized using boxes of Blocks of Iron in columns of 10. Each of these containers has: 
 
-<a href="google.com">hi</a>
+. A sign that says the container name
+. A sign that says the container image
+. A start/stop button inside the container
+  . Stopped containers have floors and ceilings made of Blocks of Redstone rather than Blocks of Iron.
+
+To see an image of one of these containers, see <<container>>.
+
+[[container]]
+image::https://github.com/AdityaGupta1/mobycraft/blob/master/images/outside-container.png[Docker container in Minecraft]
 
 == Other
