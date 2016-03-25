@@ -33,6 +33,7 @@ Containers in this mod are visualized using boxes of Blocks of Iron in columns o
 . A sign that says the container image
 . A start/stop button inside the container
   . Stopped containers have floors and ceilings made of Blocks of Redstone rather than Blocks of Iron.
+. A Docker logo block above the entrance
 
 To see an image of one of these containers, see <<container>>.
 
@@ -41,3 +42,9 @@ To see an image of one of these containers, see <<container>>.
 image::https://github.com/AdityaGupta1/mobycraft/blob/master/images/outside-container.png[A Minecraft Docker container]
 
 == Other
+
+The mod also has a fun new mob - Moby the 3D Minecraft whale mascot! He is a 3D version of the Docker whale in Minecraft, and he can swim around water with ease. He can be spawned using a spawn egg and will follow you if you are holding raw fish in your hand. He looks like <<Moby>>.
+
+[[Moby]]
+.Moby the 3D Minecraft whale mascot!
+image::https://github.com/AdityaGupta1/mobycraft/blob/master/images/docker-whale.png[Moby the 3D Minecraft whale mascot!]
