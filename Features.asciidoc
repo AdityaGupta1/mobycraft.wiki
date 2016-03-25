@@ -2,6 +2,8 @@
 
 This page lists the features of the mod and what they do.
 
+The config file for this mod can be found in `<your minecraft directory>/config/mobycraft/mobycraft.txt`.
+
 == Commands
 
 This mod makes many Docker commands usable in Minecraft. To see the full list of commands and their purposes, see <<commands_list>>.
