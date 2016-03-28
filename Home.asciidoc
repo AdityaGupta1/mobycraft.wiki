@@ -18,7 +18,7 @@ This mod does not currently have a packaged JAR file for use because of issues w
 
 To download and run the mod, you will need:
 
-. [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]JDK
+. http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[JDK]
 . Eclipse
 . Minecraft Forge
 
