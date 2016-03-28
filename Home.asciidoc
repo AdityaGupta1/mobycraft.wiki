@@ -19,8 +19,8 @@ This mod does not currently have a packaged JAR file for use because of issues w
 To download and run the mod, you will need:
 
 . http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[JDK]
-. Eclipse
-. Minecraft Forge
+. http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2[Eclipse]
+. http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8.9-11.15.1.1808/forge-1.8.9-11.15.1.1808-mdk.zip[Minecraft Forge]
 
 == Troubleshooting
 
