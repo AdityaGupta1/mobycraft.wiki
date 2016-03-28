@@ -14,7 +14,13 @@ To see what features are coming soon, see the https://github.com/AdityaGupta1/mo
 
 == Download + Install
 
-TODO over spring break
+This mod does not currently have a packaged JAR file for use because of issues with the libraries needed for docker-java (the Java API that the mod uses to do Docker stuff). To run the mod, you will need to run it from a development environment. Once you have it installed, feel free to make pull requests to the code if you can help improve the mod or fix an issue.
+
+To download and run the mod, you will need:
+
+. [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]JDK
+. Eclipse
+. Minecraft Forge
 
 == Troubleshooting
 
