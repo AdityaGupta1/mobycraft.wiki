@@ -18,7 +18,7 @@ TODO for when JAR file works (see https://github.com/AdityaGupta1/mobycraft/issu
 
 == Development
 
-For instructions on how to download the mod for development purposes, see the https://github.com/AdityaGupta1/mobycraft/wiki/Development[Development page].
+For instructions on how to download the mod for development purposes, see the ./Development[Development page].
 
 == Troubleshooting
 
