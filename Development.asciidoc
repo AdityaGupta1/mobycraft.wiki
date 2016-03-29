@@ -68,4 +68,4 @@ After this, when you open up the "`MDKExample`" folder by clicking on the gray a
 
 You should see a green "`play`" button that looks like image:https://github.com/AdityaGupta1/mobycraft/blob/master/images/eclipse-play-button.png[]. Click on that button to run Minecraft. In Minecraft, create a new world and enter the world so you can start using mobycraft!
 
-To use the mod, check out the link:Features#commands[commands list] on the Features page.
+To use the mod, check out the link:Features#commands[commands list] on the Features page. The first thing you will want to do is use `/docker path <path>` to tell Minecraft where your Docker machine is. Next, go to a location in your Minecraft world and use `/docker set_start_pos` to set your location as the location to start building containers. After that you can use any of the other commands that you want to use.
