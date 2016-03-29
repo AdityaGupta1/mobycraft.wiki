@@ -1,6 +1,8 @@
 = Welcome to the mobycraft wiki!
 
-This wiki will help you get started with mobycraft. Here, you can find features of the mod, instructions for downloading + installing the mod, ways to debug common errors, and more.
+This wiki will help you get started with mobycraft.
+
+You can find features of the mod, instructions for developing the mod, ways to debug common errors, and more.
 
 == Features
 
