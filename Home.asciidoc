@@ -14,7 +14,11 @@ To see what features are coming soon, see the https://github.com/AdityaGupta1/mo
 
 == Download + Install
 
+TODO for when JAR file works (see https://github.com/AdityaGupta1/mobycraft/issues/11[issue #11])
 
+== Development
+
+For instructions on how to download the mod for development purposes, see the https://github.com/AdityaGupta1/mobycraft/wiki/Development[Development page]
 
 [[troubleshooting]]
 == Troubleshooting
