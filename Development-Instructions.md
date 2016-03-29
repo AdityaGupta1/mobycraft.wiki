@@ -1,4 +1,4 @@
-== Development Instructions
+= Development Instructions
 
 This mod does not currently have a packaged JAR file for use because of issues with the libraries needed for docker-java (the Java API that the mod uses to do Docker stuff). To run the mod, you will need to run it from a development environment. 
 
