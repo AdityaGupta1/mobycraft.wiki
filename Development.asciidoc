@@ -51,7 +51,7 @@ The last steps before you can run the mod are:
 
 . https://github.com/AdityaGupta1/mobycraft/archive/master.zip[Download] this repository as a zip file
 . Open up the "`src`" folder - there should be another "`src`" folder inside
-. Replace the "`src`" folder in your "`forge`" directory with the "`src`" folder from this repository
+. Replace the "`src`" folder in your "`forge`" directory with the "`src`" folder (the second one) from this repository
 . https://www.dropbox.com/s/00wxvtjab8yq4xp/libraries.zip?dl=0[Download] the .zip file of all the libraries required for mobycraft
 . Go to "`Eclipse > Preferences`" and select "`Java > Build Path > User Libraries`"
 . Click "`New...`" and put "`mobycraft`" as the library name
