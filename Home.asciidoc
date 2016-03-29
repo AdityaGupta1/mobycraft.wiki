@@ -2,7 +2,7 @@
 
 This wiki will help you get started with mobycraft.
 
-You can find features of the mod, instructions for developing the mod, ways to debug common errors, and more.
+You can learn about features of the mod, instructions for developing the mod, ways to debug common errors, and more.
 
 == Features
 
