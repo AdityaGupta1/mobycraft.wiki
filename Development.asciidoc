@@ -57,6 +57,10 @@ The last steps before you can run the mod are:
 . Click "`New...`" and put "`mobycraft`" as the library name
 . Select your new "`mobycraft`" library and use the "`Add External JARs...`" button to add all of the JARs from the library .zip file into your new user library
 .. You can select multiple JAR files at a time to add them all at once
+. Click "`OK`" to create the user library
+. Right-click on the "`MDKExample`" folder and select "`Build Path > Add Libraries...`"
+. Select "`User Library`", then click "`Next >`"
+. Mark the checkbox next to your "`mobycraft`" library, then click "`Finish`" to add the library to your project
 
 After this, when you open up the "`MDKExample`" folder by clicking on the gray arrow next to it, you should see a list of folders with two folders at the top - "`src/main/java`" and "`src/main/resources`". These folders contain all of the mod's source files, images, and other assets.
 
