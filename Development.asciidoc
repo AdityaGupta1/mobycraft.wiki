@@ -52,6 +52,11 @@ The last steps before you can run the mod are:
 . https://github.com/AdityaGupta1/mobycraft/archive/master.zip[Download] this repository as a zip file
 . Open up the "`src`" folder - there should be another "`src`" folder inside
 . Replace the "`src`" folder in your "`forge`" directory with the "`src`" folder from this repository
+. https://www.dropbox.com/s/00wxvtjab8yq4xp/libraries.zip?dl=0[Download] the .zip file of all the libraries required for mobycraft
+. Go to "`Eclipse > Preferences`" and select "`Java > Build Path > User Libraries`"
+. Click "`New...`" and put "`mobycraft`" as the library name
+. Select your new "`mobycraft`" library and use the "`Add External JARs...`" button to add all of the JARs from the library .zip file into your new user library
+  . You can select multiple JAR files at a time to add them all at once
 
 After this, when you open up the "`MDKExample`" folder by clicking on the gray arrow next to it, you should see a list of folders with two folders at the top - "`src/main/java`" and "`src/main/resources`". These folders contain all of the mod's source files, images, and other assets.
 
