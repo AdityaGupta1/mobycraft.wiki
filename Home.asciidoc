@@ -63,7 +63,7 @@ You should see a green "`play`" button that looks like image:https://github.com/
 
 For help fixing common errors, look at the [troubleshooting] section below.
 
-[[troubleshooting]
+[[troubleshooting]]
 == Troubleshooting
 
 .Common errors and how to fix them
