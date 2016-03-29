@@ -59,8 +59,11 @@ The last steps before you can run the mod are:
 
 After this, when you open up the "`MDKExample`" folder by clicking on the gray arrow next to it, you should see a list of folders with two folders at the top - "`src/main/java`" and "`src/main/resources`". These folders contain all of the mod's source files, images, and other assets.
 
-You should see a green "`play`" button that looks like image:https://github.com/AdityaGupta1/mobycraft/blob/master/images/eclipse-play-button.png[].
+You should see a green "`play`" button that looks like image:https://github.com/AdityaGupta1/mobycraft/blob/master/images/eclipse-play-button.png[]. Click on that button to run Minecraft. In Minecraft, create a new world and enter the world so you can start using mobycraft!
 
+For help fixing common errors, look at the [troubleshooting] section below.
+
+[[troubleshooting]
 == Troubleshooting
 
 .Common errors and how to fix them
