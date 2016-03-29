@@ -62,7 +62,7 @@ The last steps before you can run the mod are:
 . Select "`User Library`", then click "`Next >`"
 . Mark the checkbox next to your "`mobycraft`" library, then click "`Finish`" to add the library to your project
 
-After this, when you open up the "`MDKExample`" folder by clicking on the gray arrow next to it, you should see a list of folders with two folders at the top - "`src/main/java`" and "`src/main/resources`". These folders contain all of the mod's source files, images, and other assets.
+After this, when you open up the "`MDKExample`" folder by clicking on the gray arrow next to it, you should see a list of folders with two folders at the top - "`src/main/java`" and "`src/main/resources`". These folders contain all of the mod's source files, images, and other assets. Underneath those folders, you will see a library called "`JRE System Library`", and underneath that, you will see the new "`mobycraft`" library you made.
 
 == Run the Mod
 
