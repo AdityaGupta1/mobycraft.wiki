@@ -22,4 +22,4 @@ For instructions on how to download the mod for development purposes, see the ht
 
 == Troubleshooting
 
-For a list of common errors and how to fix them, see the https://github.com/AdityaGupta1/mobycraft/wiki/Troubleshooting[Troubleshooting page].
+For a list of common errors and how to fix them, see the link::Troubleshooting[Troubleshooting page].
