@@ -54,7 +54,7 @@ The last steps before you can run the mod are:
 . Replace the "`src`" folder in your "`forge`" directory with the "`src`" folder (the second one) from this repository
 . https://www.dropbox.com/s/00wxvtjab8yq4xp/libraries.zip?dl=1&pv=1[Download] the `.zip` file of all the libraries required for mobycraft
 . Go to "`Eclipse > Preferences`" and select "`Java > Build Path > User Libraries`"
-. Click "`New...`" and put "`mobycraft`" as the library name
+. Click "`New...`" and type "`mobycraft`" as the library name
 . Select your new "`mobycraft`" library and use the "`Add External JARs...`" button to add all of the JARs from the library `.zip` file into your new user library
 .. You can select multiple JAR files at a time to add them all at once
 . Click "`OK`" to create the user library
