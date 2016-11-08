@@ -25,7 +25,7 @@ After you have installed JDK, follow the instructions for Mac or Windows as expl
 . Change directory to Desktop as `cd Desktop`
 . Make a new directory by giving the command `mkdir forge`
 . Change to the directory `cd forge`
-. Unzip the downloaded Forge 1.8 zip file as `unzip ~/Downloads/forge-1.8-11.14.3.1450-src.zip`
+. Unzip the downloaded Forge 1.8 zip file as `unzip ~/Downloads/forge-1.8.9-11.15.1.1722-mdk.zip`
 . Give the command `./gradlew setupDecompWorkspace eclipse`. The output should show `BUILD SUCCESSFUL`.
 
 === Windows
